@@ -1,26 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Unbounded:wght@200..900&display=swap');
+
 @import "tailwindcss";
 
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Primary Colors (Brand & Main Actions) */
+  --prim-color: #1A73E8;
+  --prim-hover: #1668C1;
+  --prim-light: #E3F2FD;
+
+  /* Secondary Colors (Accents & CTAs) */
+  --secondary-color: #FF8800;
+  --secondary-hover: #E55500;
+  --secondary-light: #FFF3E0;
+
+  /* Success Colors (Positive Feedback / Availability) */
+  --success-color: #34A853;
+  --success-light: #E8F4EA;
+
+  /* Warning Colors (Stock Alerts & Countdown Timers) */
+  --warning-color: #F9AB00;
+  --warning-light: #FFF8E1;
+
+  /* Danger Colors (Errors & Out-of-Stock) */
+  --danger-color: #EA4335;
+  --danger-light: #FDECEA;
+
+  /* Grayscale (Text, Dividers, Backgrounds) */
+  --gray-900: #212121;
+  --gray-700: #424242;
+  --gray-500: #9E9E9E;
+  --gray-300: #E0E0E0;
+  --gray-100: #F5F5F5;
+
+  /* Base Colors */
+  --white-color: #FFFFFF;
+  --black-color: #000000;
+
+  /* Fonts */
+  --Unbounded: 'Unbounded', sans-serif;
+  --Merienda: 'Merienda', cursive;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  scroll-behavior: smooth;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.Unbounded {
+  font-family: var(--Unbounded);
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.Merienda {
+  font-family: var(--Merienda);
 }

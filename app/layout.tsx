@@ -1,16 +1,33 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Merienda, Unbounded } from "next/font/google";
 import "./globals.css";
+import ShopPalHeader from "./component/Navbar/ShopPalHeader";
+import Footer from "./component/Footer/Footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const unbounded = Unbounded({
+  variable: "--font-unbounded",
   subsets: ["latin"],
+  display: "swap",
+});
+
+const merienda = Merienda({
+  variable: "--font-merienda",
+  subsets: ["latin"],
+  display: "swap",
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+ 
 });
+
+const geistSans = Geist ({
+  variable: "--font-geist",
+  subsets: ["latin"],
+ 
+});
+
 
 export const metadata: Metadata = {
   title: "Create Next App",
@@ -24,10 +41,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${unbounded.variable} ${merienda.variable} ${geistMono.variable} ${geistSans.variable} bg-white text-black`}
       >
+        <ShopPalHeader />
         {children}
+        <Footer />
       </body>
     </html>
   );
